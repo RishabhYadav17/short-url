@@ -23,8 +23,8 @@ A clean, full-stack URL shortening service built with Node.js, Express, and Mong
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/LinkSwift.git
-   cd LinkSwift
+   git clone https://github.com/RishabhYadav17/short-url.git
+   cd short-url
    ```
 
 2. **Install dependencies**
